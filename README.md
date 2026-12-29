@@ -1,5 +1,9 @@
 # QQ 连接保活
 
+## 2026.12.30.1 QQ 更新
+
+共享守护仅在最近 30 分钟确认过在线、托管账号和会话标记一致、连续等待登录且无待处理消息时尝试一次插件重载。仍需验证时记录 manual-confirmation-needed，不代替扫码。[下载八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。
+
 ## 2026.12.20.6 共享守护兼容性
 
 单独卸载 QQ 保活时会检查 Ollama 守护组件，保留仍在使用的共享任务。请配合同版本的 whalelife-monitor 或合集使用。Ollama 组件和启用说明由共享守护包提供。
