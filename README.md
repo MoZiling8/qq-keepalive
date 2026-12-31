@@ -2,7 +2,7 @@
 
 ## 2026.12.30.1 QQ 更新
 
-共享守护仅在最近 30 分钟确认过在线、托管账号和会话标记一致、连续等待登录且无待处理消息时尝试一次插件重载。仍需验证时记录 manual-confirmation-needed，不代替扫码。[下载八模块合集](https://github.com/Tianming-Lei/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。
+共享守护仅在最近 30 分钟确认过在线、托管账号和会话标记一致、连续等待登录且无待处理消息时尝试一次插件重载。仍需验证时记录 manual-confirmation-needed，不代替扫码。[下载八模块合集](https://github.com/MoZiling8/whalelife-monitor/raw/zip/dist-whalelife-suite.zip)。
 
 ## 2026.12.20.6 共享守护兼容性
 
